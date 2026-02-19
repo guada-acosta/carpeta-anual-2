@@ -1,0 +1,131 @@
+/* General */
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+body {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+    color: #333;
+    margin: 0px;
+    overflow-x: hidden;
+    background-image: url('../imagenes/fondo.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    position: relative;
+}
+a {
+    text-decoration: none;
+}
+a, a:hover, a:visited, a:active {
+    color: #333;
+}
+
+.contenedor-sm, .contenedor-md, .contenedor-lg {
+    padding: 12px;
+    margin: 0 auto;
+}
+.contenedor-sm {
+    max-width: 960px;
+}
+.contenedor-md {
+    max-width: 1200px;
+}
+.contenedor-lg {
+    max-width: 1400px;
+}
+
+/* Section */
+section {
+    width: 100%;
+    margin: 200px 0
+}
+
+/* Header */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: rgba(255, 255, 255, 0.2); 
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+header .contenedor-sm {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+}
+header .logo {
+    padding: 0px;
+    display: flex;
+}
+header .logo img {
+    max-width: 30px;
+}
+header nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    gap: 4px;
+    padding: 0px;
+    margin: 0px;
+}
+header li a {
+    text-decoration: none;
+    color: #222;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 10px 15px;
+    transition: all 0.3s ease;
+}
+header li a:hover {
+    color: #f6bda4;
+    transform: translateY(-1px);
+}
+
+/* Animaciones */
+.animacion-grayscale img {
+    filter: grayscale(100%);
+    transition: filter 0.3s ease;
+}
+.animacion-grayscale:hover img {
+    filter: grayscale(0);
+}
+.animacion-sepia {
+    filter: sepia(0.1);
+    transition: filter 0.3s ease, width 0.3s ease, height 0.3s ease, margin 0.3s ease;
+    width: calc(100% + 30px);
+    height: calc(100vh - 20px) !important;  
+    margin: -15px;
+}
+.animacion-sepia:hover {
+    filter: sepia(0);
+    width: 100%;
+    height: calc(100vh - 64px);
+    margin: 0px;
+}
+.animacion-zoom img,
+.animacion-zoom-mini img {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.animacion-zoom:hover img,
+.animacion-zoom-mini:hover img {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3)
+}
+.animacion-zoom:hover img {
+    transform: scale(1.1);
+}
+.animacion-zoom-mini:hover img {
+    transform: scale(1.03)
+}

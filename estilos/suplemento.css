@@ -1,0 +1,42 @@
+/* Section */
+section {
+    margin: 100px 0
+}
+
+/* Section 1 */
+section.section-1 .contenedor-sm {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+section.section-1 .contenedor-sm img {
+    flex: 1;
+    width: 0;
+    min-width: 0;
+    height: auto;
+}
+
+
+/* Section 2 */
+section.section-2 .contenedor-md {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 40px;
+}
+section.section-2 .contenedor-md img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Section 3 */
+section.section-3 .contenedor-sm {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 40px;
+}
+section.section-3 .contenedor-sm img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
